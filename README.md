@@ -1,2 +1,2 @@
 # git-learning
-This is tolearn 
+This is to learn 
